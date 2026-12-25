@@ -1,0 +1,23 @@
+AUTO LODKA - mod Fabric 1.21.11 (tylko po stronie klienta)
+
+BUDOWANIE (GitHub, bez instalowania czegokolwiek)
+1. Zaloz konto na github.com i nowe repozytorium.
+2. Rozpakuj zip i wrzuc ZAWARTOSC folderu autolodka (Add file > Upload files).
+3. Sprawdz, czy w repo jest .github/workflows/build.yml. Jesli nie:
+   Add file > Create new file, nazwa .github/workflows/build.yml, wklej tresc.
+4. Zakladka Actions > build > po zielonym ptaszku pobierz "autolodka-mod".
+5. Rozpakuj. Do folderu mods wrzuc autolodka-1.0.0.jar (nie ten z "sources")
+   razem z Fabric API dla 1.21.11.
+Masz Jave 21 i Gradle 9.2? Wystarczy: gradle build (wynik w build/libs).
+
+STEROWANIE (zmienisz w Opcje > Sterowanie)
+K - start/stop nagrywania trasy
+J - plyn po trasie / zatrzymaj
+H - plyn z powrotem / zatrzymaj
+Komunikaty moda sa nad paskiem przedmiotow.
+
+UWAGI
+- Zapisywana jest jedna trasa (config/autolodka_trasa.txt), dla jednego swiata.
+- Autopilot nie omija przeszkod, plynie po tym, co nagrales.
+- Przy sterowaniu nie zamykaj okna pauza: F3+P wylacza pauze po utracie focusu.
+- Na serwerach automatyzacja bywa zakazana i mozna dostac bana - sprawdz regulamin.
