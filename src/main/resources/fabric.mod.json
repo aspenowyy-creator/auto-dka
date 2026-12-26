@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "id": "autolodka",
+  "id": "starclient",
   "version": "${version}",
-  "name": "Auto Lodka",
-  "description": "Nagraj trase lodka, a potem plyn automatycznie.",
-  "environment": "client",
-  "entrypoints": { "client": ["pl.autolodka.AutoLodkaClient"] },
+  "name": "StarClient",
+  "description": "StarClient: menu, auto lodka i podswietlenie graczy.",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "pl.starclient.AutoLodkaClient",
+      "pl.starclient.StarClient"
+    ]
+  },
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "1.21.11",
     "java": ">=21",
     "fabric-api": "*"
+  },
+  "breaks": {
+    "podswietlenie": "*"
   }
 }

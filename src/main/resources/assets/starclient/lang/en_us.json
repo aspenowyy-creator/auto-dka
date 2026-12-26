@@ -1,0 +1,8 @@
+{
+  "key.starclient.nagraj": "Record route (start/stop)",
+  "key.starclient.plyn": "Follow route (start/stop)",
+  "key.starclient.wroc": "Follow route back (start/stop)",
+  "key.starclient.widok": "Show/hide route",
+  "key.starclient.menu": "Open StarClient menu",
+  "key.category.starclient.main": "StarClient"
+}
