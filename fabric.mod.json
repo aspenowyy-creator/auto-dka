@@ -2,10 +2,15 @@
   "schemaVersion": 1,
   "id": "autolodka",
   "version": "${version}",
-  "name": "Auto Lodka",
-  "description": "Nagraj trase lodka, a potem plyn automatycznie.",
+  "name": "StarClient",
+  "description": "StarClient: menu dla gry jednoosobowej i auto lodka.",
   "environment": "client",
-  "entrypoints": { "client": ["pl.autolodka.AutoLodkaClient"] },
+  "entrypoints": {
+    "client": [
+      "pl.autolodka.AutoLodkaClient",
+      "pl.autolodka.StarClient"
+    ]
+  },
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "1.21.11",

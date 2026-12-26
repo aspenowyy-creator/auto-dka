@@ -3,5 +3,7 @@
   "key.autolodka.nagraj": "Nagraj trasę (start/stop)",
   "key.autolodka.plyn": "Płyń po trasie (start/stop)",
   "key.autolodka.wroc": "Płyń z powrotem (start/stop)",
-  "key.autolodka.widok": "Pokaż/ukryj trasę"
+  "key.autolodka.widok": "Pokaż/ukryj trasę",
+  "key.starclient.menu": "Otwórz menu StarClient",
+  "key.category.starclient.main": "StarClient"
 }

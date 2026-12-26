@@ -3,5 +3,7 @@
   "key.autolodka.nagraj": "Record route (start/stop)",
   "key.autolodka.plyn": "Follow route (start/stop)",
   "key.autolodka.wroc": "Follow route back (start/stop)",
-  "key.autolodka.widok": "Show/hide route"
+  "key.autolodka.widok": "Show/hide route",
+  "key.starclient.menu": "Open StarClient menu",
+  "key.category.starclient.main": "StarClient"
 }
