@@ -2,7 +2,7 @@ plugins {
     id 'fabric-loom' version '1.14-SNAPSHOT'
 }
 
-version = '1.3.0'
+version = '1.4.0'
 group = 'pl.starclient'
 base { archivesName = 'starclient' }
 
@@ -23,6 +23,3 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
-// stare pliki sprzed zmiany nazwy moga zostac w repozytorium, ale nie trafiaja do moda
-sourceSets.main.java.exclude 'pl/autolodka/**'
-sourceSets.main.resources.exclude 'assets/autolodka/**'
