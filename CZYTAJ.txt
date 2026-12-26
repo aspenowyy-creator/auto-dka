@@ -6,7 +6,7 @@ BUDOWANIE (GitHub, bez instalowania czegokolwiek)
 3. Sprawdz, czy w repo jest .github/workflows/build.yml. Jesli nie:
    Add file > Create new file, nazwa .github/workflows/build.yml, wklej tresc.
 4. Zakladka Actions > build > po zielonym ptaszku pobierz "autolodka-mod".
-5. Rozpakuj. Do folderu mods wrzuc autolodka-1.0.0.jar (nie ten z "sources")
+5. Rozpakuj. Do folderu mods wrzuc autolodka-1.1.0.jar (nie ten z "sources")
    razem z Fabric API dla 1.21.11.
 Masz Jave 21 i Gradle 9.2? Wystarczy: gradle build (wynik w build/libs).
 
@@ -14,6 +14,7 @@ STEROWANIE (zmienisz w Opcje > Sterowanie)
 K - start/stop nagrywania trasy
 J - plyn po trasie / zatrzymaj
 H - plyn z powrotem / zatrzymaj
+V - pokaz/ukryj linie trasy
 Komunikaty moda sa nad paskiem przedmiotow.
 
 UWAGI
