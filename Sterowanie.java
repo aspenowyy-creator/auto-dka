@@ -1,4 +1,4 @@
-package pl.autolodka;
+package pl.starclient;
 
 import java.util.ArrayList;
 import java.util.List;

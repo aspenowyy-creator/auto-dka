@@ -1,4 +1,4 @@
-package pl.autolodka;
+package pl.starclient;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;

@@ -1,4 +1,4 @@
-package pl.autolodka;
+package pl.starclient;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;

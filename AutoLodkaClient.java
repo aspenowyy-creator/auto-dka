@@ -1,4 +1,4 @@
-package pl.autolodka;
+package pl.starclient;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import java.io.IOException;
@@ -42,19 +42,19 @@ public class AutoLodkaClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         KeyMapping.Category kategoria = KeyMapping.Category.register(
-                Identifier.fromNamespaceAndPath("autolodka", "main"));
+                Identifier.fromNamespaceAndPath("starclient", "main"));
         klawiszNagraj = klawisz("nagraj", GLFW.GLFW_KEY_K, kategoria);
         klawiszPlyn = klawisz("plyn", GLFW.GLFW_KEY_J, kategoria);
         klawiszWroc = klawisz("wroc", GLFW.GLFW_KEY_H, kategoria);
         klawiszWidok = klawisz("widok", GLFW.GLFW_KEY_V, kategoria);
         wczytaj();
-        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("autolodka", "licznik"), this::rysuj);
+        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("starclient", "licznik"), this::rysuj);
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);
     }
 
     private KeyMapping klawisz(String nazwa, int kod, KeyMapping.Category kategoria) {
         return KeyBindingHelper.registerKeyBinding(
-                new KeyMapping("key.autolodka." + nazwa, InputConstants.Type.KEYSYM, kod, kategoria));
+                new KeyMapping("key.starclient." + nazwa, InputConstants.Type.KEYSYM, kod, kategoria));
     }
 
     private void tick(Minecraft mc) {
@@ -214,7 +214,7 @@ public class AutoLodkaClient implements ClientModInitializer {
         try {
             Files.write(plik, linie);
         } catch (IOException e) {
-            System.err.println("[autolodka] nie mozna zapisac trasy: " + e);
+            System.err.println("[starclient] nie mozna zapisac trasy: " + e);
         }
     }
 
@@ -227,7 +227,7 @@ public class AutoLodkaClient implements ClientModInitializer {
             }
         } catch (IOException | RuntimeException e) {
             trasa.clear();
-            System.err.println("[autolodka] nie mozna wczytac trasy: " + e);
+            System.err.println("[starclient] nie mozna wczytac trasy: " + e);
         }
     }
 }

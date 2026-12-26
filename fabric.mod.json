@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "id": "autolodka",
+  "id": "starclient",
   "version": "${version}",
   "name": "StarClient",
-  "description": "StarClient: menu dla gry jednoosobowej i auto lodka.",
-  "environment": "client",
+  "description": "StarClient: menu, auto lodka i podswietlenie graczy.",
+  "environment": "*",
   "entrypoints": {
     "client": [
-      "pl.autolodka.AutoLodkaClient",
-      "pl.autolodka.StarClient"
+      "pl.starclient.AutoLodkaClient",
+      "pl.starclient.StarClient"
     ]
   },
   "depends": {
@@ -16,5 +16,8 @@
     "minecraft": "1.21.11",
     "java": ">=21",
     "fabric-api": "*"
+  },
+  "breaks": {
+    "podswietlenie": "*"
   }
 }
